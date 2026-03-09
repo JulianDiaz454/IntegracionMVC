@@ -4,8 +4,7 @@ import pqrsRoutes from './routes/pqrsRoutes.js';
 const app = express();
 const port = 3000;
 
-// Middleware para parsear el body en formato JSON
-app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
 
 // Registro de rutas del módulo PQRS
 app.use('/pqrs', pqrsRoutes);
